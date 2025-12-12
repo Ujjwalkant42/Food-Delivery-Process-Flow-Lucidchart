@@ -1,7 +1,6 @@
 # Food-Delivery-Process-Flow-Lucidchart
 Lucidchart process flows for a Food Delivery Platform, including As-Is (current) and To-Be (improved) workflows. Shows customer, restaurant, and delivery partner interactions with system improvements.
 
-# Food Delivery Platform – Process Flow Diagrams
 This mini Business Analysis project includes Lucidchart diagrams illustrating the workflow of a food delivery platform. It covers:
 
 - **As-Is (Current) Process Flow**
